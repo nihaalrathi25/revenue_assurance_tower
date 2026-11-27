@@ -1,0 +1,10 @@
+STANDARD PRICING & RATE CARD SCHEDULE (PRC-2026-V2)
+Applicable to: Out-of-Scope & Emergency Industrial Field Services
+
+SECTION 3: APPROVED LABOR RATES
+3.1 Standard Field Engineer Rate: Regular on-site technical labor (Monday–Saturday, 08:00 to 18:00) is billed at $120.00 per hour.
+3.2 Overtime & Emergency Multiplier: After-hours, Sunday, or statutory holiday emergency dispatches are billed at a maximum 1.25x multiplier ($150.00 per hour). Overtime rates apply only when the Work Order explicitly logs "EMERGENCY_DISPATCH" or "OVERTIME_APPROVED".
+3.3 Senior Diagnostics Specialist Rate: Billed at $165.00 per hour, applicable solely to high-voltage grid calibration work orders.
+
+SECTION 4: SPARE PARTS & CONSUMABLES MARKUP
+4.1 OEM Spare Parts: Billed at OEM list price plus a maximum 10% handling surcharge. Markups exceeding 10% require prior procurement sign-off.

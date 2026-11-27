@@ -1,0 +1,14 @@
+MASTER INDUSTRIAL SERVICE AGREEMENT (MSA-2026-IND)
+Client: Apex Heavy Industries Ltd.
+Effective Date: January 1, 2026
+
+SECTION 1: CONTRACT COVERAGE & PREVENTIVE MAINTENANCE (AMC)
+1.1 Comprehensive Annual Maintenance Contract (AMC): All scheduled preventive maintenance (PM), quarterly turbine diagnostics, lubrication, and routine filter replacements are fully covered under the fixed annual retainer fee.
+1.2 No Separate Billing for Covered Scope: Service Delivery teams shall not generate separate labor or call-out invoices for routine PM work orders unless structural component replacement outside standard wear-and-tear is explicitly authorized in writing via a Change Request (CR).
+
+SECTION 2: MILESTONE-BASED PROJECT BILLING
+2.1 Milestone Billing Gates: Capital installation and retrofit projects follow a strict 30% / 40% / 30% milestone billing schedule:
+    - Milestone 1 (30%): Triggered upon 100% completion of site survey and equipment delivery.
+    - Milestone 2 (40%): Triggered only when physical installation and mechanical assembly reach at least 75% verified completion in the Work Order log.
+    - Milestone 3 (30%): Triggered upon final commissioning sign-off and safety certification.
+2.2 Premature Milestone Invoicing: Invoices submitted for a milestone prior to reaching the verified completion threshold in the field work order must be placed on immediate hold.

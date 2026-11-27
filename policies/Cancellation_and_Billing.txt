@@ -1,0 +1,9 @@
+CANCELLATION, SITE MAPPING & INVOICING POLICY (CBP-2026-04)
+
+SECTION 5: WORK ORDER CANCELLATION RULES
+5.1 Pre-Dispatch Cancellation (More than 24 Hours Notice): If a client cancels a scheduled Work Order at least 24 hours prior to technician dispatch, the cancellation fee is $0.00. Any invoice generated against a "CANCELLED" work order status is invalid and constitutes a critical billing error.
+5.2 Late Cancellation (Less than 24 Hours Notice): Cancellations made within 24 hours of scheduled arrival incur a flat $150.00 mobilization fee, billed strictly under SKU "MOB-CANCEL-150", never as full service labor.
+
+SECTION 6: CUSTOMER & SITE MAPPING CONTROLS
+6.1 Multi-Site Billing Segregation: Each industrial plant (e.g., SITE-PUNE-01, SITE-MUM-02, SITE-CHN-03) maintains an independent cost center and tax registration.
+6.2 Site Mismatch Prohibition: The site_id and customer_id on the generated invoice must match the executing Work Order site_id. Cross-site billing is strictly prohibited and requires invoice cancellation and re-issuance to the correct plant entity.

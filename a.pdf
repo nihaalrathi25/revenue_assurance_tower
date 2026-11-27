@@ -1,0 +1,17 @@
+INDUSTRIAL SERVICE INVOICE
+
+Invoice ID: INV004
+Invoice Date: November 27, 2026
+Work Order ID: WO-5004
+Customer ID: CUST-101
+Customer Name: Apex Heavy Industries Ltd.
+Site ID: SITE-PUNE-01
+
+BILLING DETAILS
+Description: Conveyor Motor Alignment (Billed at Overtime Rate)
+Hours Billed: 10
+Hourly Rate: $150.00
+Line Total: $1,500.00
+
+TOTAL AMOUNT DUE: $1,500.00
+Notes: Standard weekday field service dispatch.

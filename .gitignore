@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local vector database & generated sample outputs
+chroma_revenue_db/
+sample_invoices/
+
+# Environment variables & Python cache
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
